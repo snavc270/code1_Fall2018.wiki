@@ -1,6 +1,6 @@
-# Welcome to the code1_Fall2018 wiki! This is where you'll be posting your homework assignments. 
+# Welcome to the code1_Fall2018 wiki! 
 
-Please post a link to your assignment along with your name. 
+This is where you'll be posting your homework assignments. Homework must be submitted before class time for full credit. To submit post a link to your assignment along with your name. 
 
 ## Week 1 
 
