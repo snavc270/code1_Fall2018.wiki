@@ -4,4 +4,3 @@ This is where you'll be posting your homework assignments. Homework must be subm
 
 ## Week 1 
 
-Student of the week: Jeff Camera!
