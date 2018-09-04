@@ -4,3 +4,7 @@ This is where you'll be posting your homework assignments. Homework must be subm
 
 ## Week 1 
 
+Michelle Nee https://gist.github.com/michellen330/1a1197af2d853e3bb6a5cc06dcc84133
+
+
+
