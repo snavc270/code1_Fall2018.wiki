@@ -1,1 +1,0 @@
-<script src="https://gist.github.com/CaliMandu/01fb198b2a0e4f59c82b700860f2c964.js"></script>
