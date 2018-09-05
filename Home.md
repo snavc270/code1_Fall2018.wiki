@@ -21,3 +21,5 @@ Kayley Woods https://gist.github.com/GitKayley/f081fd578b4b2bb7ef6c97da325ff292
 Alicia Pan https://gist.github.com/alic3579/d0bb201fa80befc2fe79b42e33e4ba94
 
 Aditi Timbadia https://gist.github.com/Adititimbadia/ee1efc12cc623fef21c581c5a916f719
+
+Michelle Chan https://gist.github.com/CaliMandu/01fb198b2a0e4f59c82b700860f2c964
