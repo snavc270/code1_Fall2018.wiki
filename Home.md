@@ -9,6 +9,8 @@ Maya Mitrasinovic https://gist.github.com/mayamitra/44ca4beef5ea2d317f159e2e1be8
 
 Esther Nam https://gist.github.com/esthernam1/b54d7b3128d726b67906e3f8d22aeaa4
 
+Michael Costello https://gist.github.com/spicymichael/e038e622ca5b347f2fbacc7f1e92286d
+
 ## Week 1 
 
 Michelle Nee https://gist.github.com/michellen330/1a1197af2d853e3bb6a5cc06dcc84133
