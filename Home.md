@@ -5,6 +5,8 @@ This is where you'll be posting your homework assignments. Homework must be subm
 ## Week 2
 Michelle Nee https://gist.github.com/michellen330/5e00f045ae8ef378495843c6c13b5b45
 
+Maya Mitrasinovic https://gist.github.com/mayamitra/44ca4beef5ea2d317f159e2e1be8f668
+
 
 ## Week 1 
 
@@ -37,4 +39,3 @@ Cindy Fan https://gist.github.com/bejcindy/3587279160b7e50f081d09401b1fd5eb
 Jiyuan Zhan https://gist.github.com/Jzhan170/cae98a8d866f3a767574f7f512771723
 
 Trevor Cheitlin https://gist.github.com/trevcheit/e82886b831e34582851f2aa197d084be
-
