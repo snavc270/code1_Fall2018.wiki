@@ -2,6 +2,9 @@
 
 This is where you'll be posting your homework assignments. Homework must be submitted before class time for full credit. To submit post a link to your assignment along with your name. 
 
+## Week 2
+
+
 ## Week 1 
 
 Michelle Nee https://gist.github.com/michellen330/1a1197af2d853e3bb6a5cc06dcc84133
@@ -34,4 +37,3 @@ Jiyuan Zhan https://gist.github.com/Jzhan170/cae98a8d866f3a767574f7f512771723
 
 Trevor Cheitlin https://gist.github.com/trevcheit/e82886b831e34582851f2aa197d084be
 
-## Week 2
