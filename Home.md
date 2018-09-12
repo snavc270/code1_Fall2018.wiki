@@ -11,6 +11,8 @@ Esther Nam https://gist.github.com/esthernam1/b54d7b3128d726b67906e3f8d22aeaa4
 
 Michael Costello https://gist.github.com/spicymichael/e038e622ca5b347f2fbacc7f1e92286d
 
+Audrey Xu https://gist.github.com/audreyxu8/4b5b1b4b052d3a4da7bc9f208c0f0e46
+
 ## Week 1 
 
 Michelle Nee https://gist.github.com/michellen330/1a1197af2d853e3bb6a5cc06dcc84133
