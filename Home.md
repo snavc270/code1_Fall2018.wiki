@@ -15,6 +15,8 @@ Audrey Xu https://gist.github.com/audreyxu8/4b5b1b4b052d3a4da7bc9f208c0f0e46
 
 Aditi Timbadia https://gist.github.com/Adititimbadia/e175a1efee23e3275eb53ecb26c9f6c8
 
+Trevor Cheitlin https://gist.github.com/trevcheit/8ba44aff0d21e9ab62788cd7e80259c2
+
 ## Week 1 
 
 Michelle Nee https://gist.github.com/michellen330/1a1197af2d853e3bb6a5cc06dcc84133
