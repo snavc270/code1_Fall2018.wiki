@@ -23,6 +23,8 @@ Shantanu Nair https://gist.github.com/KamikaziTaz1/0ec9fae012f3e3047b1c23f73d927
 
 Jiyuan Zhan https://gist.github.com/Jzhan170/2ec7e65503824251af1d474df64768a2
 
+Michelle Tu https://gist.github.com/pumibless/5fe99138f6f266a5ae8a50b1e8793199
+
 ## Week 1 
 
 Michelle Nee https://gist.github.com/michellen330/1a1197af2d853e3bb6a5cc06dcc84133
