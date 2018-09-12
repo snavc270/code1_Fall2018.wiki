@@ -31,6 +31,8 @@ Alicia Pan https://gist.github.com/alic3579/42a626801dc1474afe65ff163a6fc5bf
 
 Mariana Chahrouri https://gist.github.com/Marchahr/4bfea7e0c540a329f647d1cd26326084
 
+Michelle Chan https://gist.github.com/CaliMandu/ea872ce82781c6ed5307e3ca4494065e
+
 ## Week 1 
 
 Michelle Nee https://gist.github.com/michellen330/1a1197af2d853e3bb6a5cc06dcc84133
