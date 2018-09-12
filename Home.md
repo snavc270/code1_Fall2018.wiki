@@ -29,6 +29,7 @@ Kayley Woods https://gist.github.com/GitKayley/d6a017601ff2be76070b33d660fc6e8c
 
 Alicia Pan https://gist.github.com/alic3579/42a626801dc1474afe65ff163a6fc5bf
 
+Mariana Chahrouri "https://gist.github.com/Marchahr/4bfea7e0c540a329f647d1cd26326084
 
 ## Week 1 
 
