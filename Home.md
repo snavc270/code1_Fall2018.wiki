@@ -17,6 +17,8 @@ Aditi Timbadia https://gist.github.com/Adititimbadia/e175a1efee23e3275eb53ecb26c
 
 Trevor Cheitlin https://gist.github.com/trevcheit/8ba44aff0d21e9ab62788cd7e80259c2
 
+Cindy Fan https://gist.github.com/bejcindy/b98eebaffe12e64e38d355d2c0e268df
+
 ## Week 1 
 
 Michelle Nee https://gist.github.com/michellen330/1a1197af2d853e3bb6a5cc06dcc84133
