@@ -33,6 +33,8 @@ Mariana Chahrouri https://gist.github.com/Marchahr/4bfea7e0c540a329f647d1cd26326
 
 Michelle Chan https://gist.github.com/CaliMandu/ea872ce82781c6ed5307e3ca4494065e
 
+haneul bak (Hanul Park) https://gist.github.com/haneulbak/a00fb3aa907bbbce72f2cd7bd97ed0f1
+
 ## Week 1 
 
 Michelle Nee https://gist.github.com/michellen330/1a1197af2d853e3bb6a5cc06dcc84133
