@@ -12,6 +12,8 @@ Trevor Cheitlin https://gist.github.com/trevcheit/6a2984fc1ce107f9cc551dc10539a8
 
 Michelle Tu https://gist.github.com/pumibless/c4dcf2bb1d22e2b389ec4113d846c33b
 
+Alicia Pan https://gist.github.com/alic3579/3faefd30ae7fd30bd775d466656df82b
+
 ## Week 2
 Michelle Nee https://gist.github.com/michellen330/5e00f045ae8ef378495843c6c13b5b45
 
