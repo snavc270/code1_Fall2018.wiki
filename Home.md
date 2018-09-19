@@ -10,7 +10,7 @@ https://gist.github.com/esthernam1/f22a721083f3fabcbaf84242b428473c
 
 Trevor Cheitlin https://gist.github.com/trevcheit/6a2984fc1ce107f9cc551dc10539a858
 
-Michelle Tu https://gist.github.com/pumibless/da6e3f06d692e792f69f6647924b4f38
+Michelle Tu https://gist.github.com/pumibless/c4dcf2bb1d22e2b389ec4113d846c33b
 
 ## Week 2
 Michelle Nee https://gist.github.com/michellen330/5e00f045ae8ef378495843c6c13b5b45
