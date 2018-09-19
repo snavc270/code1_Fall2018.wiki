@@ -8,6 +8,8 @@ Audrey https://gist.github.com/audreyxu8/e16bfb2f2b2cbd7b4e700eadd63c7fb7
 Esther Nam
 https://gist.github.com/esthernam1/f22a721083f3fabcbaf84242b428473c
 
+Trevor Cheitlin https://gist.github.com/trevcheit/6a2984fc1ce107f9cc551dc10539a858
+
 ## Week 2
 Michelle Nee https://gist.github.com/michellen330/5e00f045ae8ef378495843c6c13b5b45
 
