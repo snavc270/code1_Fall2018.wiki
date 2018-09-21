@@ -14,6 +14,8 @@ Michelle Tu https://gist.github.com/pumibless/c4dcf2bb1d22e2b389ec4113d846c33b
 
 Alicia Pan https://gist.github.com/alic3579/3faefd30ae7fd30bd775d466656df82b
 
+Aditi Timbadia https://gist.github.com/Adititimbadia/ba65f51e1ac257952c7973f328aa34a1
+
 ## Week 2
 Michelle Nee https://gist.github.com/michellen330/5e00f045ae8ef378495843c6c13b5b45
 
