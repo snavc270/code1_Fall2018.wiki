@@ -5,9 +5,6 @@ This is where you'll be posting your homework assignments. Homework must be subm
 ## Week 3
 Audrey https://gist.github.com/audreyxu8/e16bfb2f2b2cbd7b4e700eadd63c7fb7
 
-Esther Nam
-https://gist.github.com/esthernam1/f22a721083f3fabcbaf84242b428473c
-
 Trevor Cheitlin https://gist.github.com/trevcheit/6a2984fc1ce107f9cc551dc10539a858
 
 Michelle Tu https://gist.github.com/pumibless/c4dcf2bb1d22e2b389ec4113d846c33b
