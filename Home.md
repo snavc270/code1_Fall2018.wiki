@@ -26,6 +26,8 @@ Esther Nam https://gist.github.com/esthernam1/64aa50a46909a319d9b18035478bf1c5
 
 Shantanu Nair https://gist.github.com/KamikaziTaz1/e2b500079be9edf8b84beea3e9c8c4f6
 
+Jiyuan Zhan https://gist.github.com/Jzhan170/afa8206516dddf61715cc3492e873a9e
+
 ## Week 2
 Michelle Nee https://gist.github.com/michellen330/5e00f045ae8ef378495843c6c13b5b45
 
