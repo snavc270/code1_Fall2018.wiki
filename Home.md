@@ -19,6 +19,8 @@ Michael Costello https://gist.github.com/spicymichael/25566258cf547d92dccb5d616b
 
 Cindy Fan https://gist.github.com/bejcindy/07586348bbd3641a94522f0305845cb4
 
+Esther Nam https://gist.github.com/esthernam1/64aa50a46909a319d9b18035478bf1c5
+
 ## Week 2
 Michelle Nee https://gist.github.com/michellen330/5e00f045ae8ef378495843c6c13b5b45
 
