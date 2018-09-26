@@ -3,6 +3,9 @@
 This is where you'll be posting your homework assignments. Homework must be submitted before class time for full credit. To submit post a link to your assignment along with your name. 
 
 ## Week 3
+
+Assyl https://gist.github.com/assyldem/8769a8a7ad9c31402677a908c8f369cc
+
 Audrey https://gist.github.com/audreyxu8/e16bfb2f2b2cbd7b4e700eadd63c7fb7
 
 Trevor Cheitlin https://gist.github.com/trevcheit/6a2984fc1ce107f9cc551dc10539a858
