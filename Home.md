@@ -30,6 +30,8 @@ Jiyuan Zhan https://gist.github.com/Jzhan170/afa8206516dddf61715cc3492e873a9e
 
 Kayley Woods https://gist.github.com/GitKayley/8cb3ce00cae012e34e35a68414ea0bd7
 
+Mariana Chahrouri "https://gist.github.com/Marchahr/7f1e8828ecd3af4f8a5748a434091691
+
 ## Week 2
 Michelle Nee https://gist.github.com/michellen330/5e00f045ae8ef378495843c6c13b5b45
 
