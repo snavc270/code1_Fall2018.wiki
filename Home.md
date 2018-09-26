@@ -17,6 +17,8 @@ Maya Mitrasinovic https://gist.github.com/mayamitra/c2e32553dc9119eabb275f850895
 
 Michael Costello https://gist.github.com/spicymichael/25566258cf547d92dccb5d616b3f1abf
 
+Cindy Fan https://gist.github.com/bejcindy/07586348bbd3641a94522f0305845cb4
+
 ## Week 2
 Michelle Nee https://gist.github.com/michellen330/5e00f045ae8ef378495843c6c13b5b45
 
