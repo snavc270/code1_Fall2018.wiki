@@ -15,6 +15,8 @@ Aditi Timbadia https://gist.github.com/Adititimbadia/ba65f51e1ac257952c7973f328a
 
 Maya Mitrasinovic https://gist.github.com/mayamitra/c2e32553dc9119eabb275f8508959627
 
+Michael Costello https://gist.github.com/spicymichael/25566258cf547d92dccb5d616b3f1abf
+
 ## Week 2
 Michelle Nee https://gist.github.com/michellen330/5e00f045ae8ef378495843c6c13b5b45
 
