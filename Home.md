@@ -26,6 +26,8 @@ Michael Costello - https://gist.github.com/spicymichael/839f00d92b200f80886af18b
 
 Michelle Tu https://gist.github.com/pumibless/a678287a9a0dca10ffbb4894589fb584
 
+Trevor Cheitlin https://gist.github.com/trevcheit/222d821bd7c5ec31d7f20d0b265c96ac
+
 
 ## Week 3
 michelle https://gist.github.com/michellen330/e4e6011aaee98efd8ca9d23aa92c9f8b
