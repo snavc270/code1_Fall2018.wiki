@@ -15,6 +15,10 @@ Cindy Fan https://gist.github.com/bejcindy/e806ab8db741bdcfff555bcefb4b8ad8
 
 Mariana Chahrouri https://gist.github.com/Marchahr/3cfa5aad511bbd856df31556b552aa8
 
+Audrey Xu - Lerb https://gist.github.com/audreyxu8/cf0d16eee7843715ac6ad87af4df7b98
+          - Return https://gist.github.com/audreyxu8/ad7bf3f24b225b472ae1a385c62cec7d
+
+
 ## Week 3
 michelle https://gist.github.com/michellen330/e4e6011aaee98efd8ca9d23aa92c9f8b
 
