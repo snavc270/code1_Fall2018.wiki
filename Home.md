@@ -11,6 +11,7 @@ Aditi Timbadia https://gist.github.com/Adititimbadia/6020ff8a238b5d2f341cb06372d
 
 Esther Nam https://gist.github.com/esthernam1/c4d2bf358fbcb21abc41bac641c8d9cd
 
+Cindy Fan https://gist.github.com/bejcindy/e806ab8db741bdcfff555bcefb4b8ad8
 ## Week 3
 michelle https://gist.github.com/michellen330/e4e6011aaee98efd8ca9d23aa92c9f8b
 
