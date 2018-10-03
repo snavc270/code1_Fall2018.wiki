@@ -24,7 +24,7 @@ David Zhan: https://gist.github.com/Jzhan170/6d150f1c9c5c7a227313e09e76a4c8c7
 
 Michael Costello - https://gist.github.com/spicymichael/839f00d92b200f80886af18bd7987732
 
-Mchelle Tu https://gist.github.com/pumibless/a678287a9a0dca10ffbb4894589fb584
+Michelle Tu https://gist.github.com/pumibless/a678287a9a0dca10ffbb4894589fb584
 
 
 ## Week 3
