@@ -18,6 +18,8 @@ Mariana Chahrouri https://gist.github.com/Marchahr/3cfa5aad511bbd856df31556b552a
 Audrey Xu - Lerb https://gist.github.com/audreyxu8/cf0d16eee7843715ac6ad87af4df7b98
           - Return https://gist.github.com/audreyxu8/ad7bf3f24b225b472ae1a385c62cec7d
 
+Alicia Pan https://gist.github.com/alic3579/75b96b2c91fd58cef2aa95c509888db3
+
 
 ## Week 3
 michelle https://gist.github.com/michellen330/e4e6011aaee98efd8ca9d23aa92c9f8b
