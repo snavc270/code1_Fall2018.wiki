@@ -3,6 +3,8 @@
 This is where you'll be posting your homework assignments. Homework must be submitted before class time for full credit. To submit post a link to your assignment along with your name. 
 
 ## Week 4
+Shantanu Nair https://gist.github.com/KamikaziTaz1/a6ab478d04ec95f5fe7e80410efd6657
+
 Maya Mitrasinovic https://gist.github.com/mayamitra/650e4754630c1aed4ff69d56940a9ec4
 
 Aditi Timbadia https://gist.github.com/Adititimbadia/6020ff8a238b5d2f341cb06372d87131
