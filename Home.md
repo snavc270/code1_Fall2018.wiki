@@ -13,6 +13,11 @@ Aditi Timbadia https://gist.github.com/Adititimbadia/3d0529ccbdb60952be0d113bd02
 
 Shantanu Nair https://gist.github.com/KamikaziTaz1/50c4e041d9f745d2be732d308fc1fb8d
 
+Cindy Fan
+https://github.com/bejcindy/Code-1/blob/master/Homework/sketch_10_Print_Pattern/sketch_10_Print_Pattern.pde
+https://github.com/bejcindy/Code-1/blob/master/Homework/Star_Loops/Star_Loops.pde
+https://github.com/bejcindy/Code-1/blob/master/Homework/MidTermPractice/MidTermPractice.pde
+
 
 
 ## Week 4
