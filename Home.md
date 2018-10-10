@@ -22,6 +22,10 @@ Esther Nam
 https://gist.github.com/esthernam1/6da5bdca44b3e5f62b5d78a2bdde0d12
 https://gist.github.com/esthernam1/b5f4b7a416548f5743844b6fae6c5eb6
 
+David Zhan
+https://gist.github.com/Jzhan170/6d39e93a8e1cc98a33165b220367fb01
+https://gist.github.com/Jzhan170/129faf01ebc0a82ad1668fa57ccce549
+https://gist.github.com/Jzhan170/63b5feafd64fedcf206152a281fb96b7
 
 ## Week 4
 Shantanu Nair https://gist.github.com/KamikaziTaz1/a6ab478d04ec95f5fe7e80410efd6657
