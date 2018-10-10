@@ -36,6 +36,12 @@ https://github.com/mayamitra/code1/blob/master/Week5/week5_homework_midtermPract
 https://github.com/mayamitra/code1/blob/master/Week5/week5_homeworkLoop/week5_homeworkLoop.pde
 https://github.com/mayamitra/code1/blob/master/Week5/week5_10PrintPattern/week5_10PrintPattern.pde
 
+Alicia Pan:
+https://gist.github.com/alic3579/0f55eb6aee3b14844e8144f6e65e9c2e
+https://gist.github.com/alic3579/57efd0a645eedb9f2651e421cdf9aafc
+https://gist.github.com/alic3579/109e5a34d7affb506faf5e4258fb2772
+https://gist.github.com/alic3579/1fc69d361716a637d2a587650e42c0f7
+
 ## Week 4
 Shantanu Nair https://gist.github.com/KamikaziTaz1/a6ab478d04ec95f5fe7e80410efd6657
 
