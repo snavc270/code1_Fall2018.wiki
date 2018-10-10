@@ -50,6 +50,9 @@ Aditi Timbadia
 https://gist.github.com/Adititimbadia/3d0529ccbdb60952be0d113bd02abe01
 https://gist.github.com/Adititimbadia/82cc26ed3e0dea64cd97fb3deed4fac8
 
+Trevor Cheitlin
+https://gist.github.com/trevcheit/bd2a1ca379e2234349355572ad98aeea
+
 ## Week 4
 Shantanu Nair https://gist.github.com/KamikaziTaz1/a6ab478d04ec95f5fe7e80410efd6657
 
