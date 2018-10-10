@@ -18,6 +18,9 @@ https://github.com/bejcindy/Code-1/blob/master/Homework/sketch_10_Print_Pattern/
 https://github.com/bejcindy/Code-1/blob/master/Homework/Star_Loops/Star_Loops.pde
 https://github.com/bejcindy/Code-1/blob/master/Homework/MidTermPractice/MidTermPractice.pde
 
+Esther Nam
+https://gist.github.com/esthernam1/6da5bdca44b3e5f62b5d78a2bdde0d12
+https://gist.github.com/esthernam1/b5f4b7a416548f5743844b6fae6c5eb6
 
 
 ## Week 4
