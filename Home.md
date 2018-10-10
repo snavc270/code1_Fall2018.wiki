@@ -22,6 +22,10 @@ Esther Nam
 https://gist.github.com/esthernam1/6da5bdca44b3e5f62b5d78a2bdde0d12
 https://gist.github.com/esthernam1/b5f4b7a416548f5743844b6fae6c5eb6
 
+Michael Costello
+homework - https://gist.github.com/spicymichael/830b3725297c4d25487acf1d6787200e
+midterm - https://gist.github.com/spicymichael/d4d5e6abb192d703a80384afeb866204
+
 David Zhan
 https://gist.github.com/Jzhan170/6d39e93a8e1cc98a33165b220367fb01
 https://gist.github.com/Jzhan170/129faf01ebc0a82ad1668fa57ccce549
