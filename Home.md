@@ -42,7 +42,7 @@ https://gist.github.com/alic3579/57efd0a645eedb9f2651e421cdf9aafc
 https://gist.github.com/alic3579/109e5a34d7affb506faf5e4258fb2772
 https://gist.github.com/alic3579/1fc69d361716a637d2a587650e42c0f7
 
-haneul bak (Hanul Park)https://gist.github.com/haneulbak/a4efac192c08db36601ce064609c71e6
+haneul bak (Hanul Park) https://gist.github.com/haneulbak/a4efac192c08db36601ce064609c71e6
 https://gist.github.com/haneulbak/5cd394a069842c9b3afa0fee9cb6cca0
 
 ## Week 4
