@@ -5,9 +5,9 @@ This is where you'll be posting your homework assignments. Homework must be subm
 ## Week 5
 
 Mariana Chahrouri 
-Sketch: https://gist.github.com/Marchahr/fb335d841d97ef14873f4901f87f03d3
-Practice Midterm: https://gist.github.com/Marchahr/fb335d841d97ef14873f4901f87f03d3
-Reading: https://gist.github.com/Marchahr/e4d07ca3cdf65310bd1c6c1f32ac1848
+https://gist.github.com/Marchahr/fb335d841d97ef14873f4901f87f03d3
+https://gist.github.com/Marchahr/fb335d841d97ef14873f4901f87f03d3
+https://gist.github.com/Marchahr/e4d07ca3cdf65310bd1c6c1f32ac1848
 
 
 ## Week 4
