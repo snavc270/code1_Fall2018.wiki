@@ -52,6 +52,7 @@ https://gist.github.com/Adititimbadia/82cc26ed3e0dea64cd97fb3deed4fac8
 
 Trevor Cheitlin
 https://gist.github.com/trevcheit/bd2a1ca379e2234349355572ad98aeea
+https://gist.github.com/trevcheit/3322019396a4a4993db0d0a00896ba28
 
 Audrey Xu
 https://gist.github.com/audreyxu8/0e0987d8e98951354c4a12bd4dfb6c66
