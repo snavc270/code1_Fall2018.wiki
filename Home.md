@@ -31,6 +31,11 @@ https://gist.github.com/Jzhan170/6d39e93a8e1cc98a33165b220367fb01
 https://gist.github.com/Jzhan170/129faf01ebc0a82ad1668fa57ccce549
 https://gist.github.com/Jzhan170/63b5feafd64fedcf206152a281fb96b7
 
+Maya Mitrasinovic:
+https://github.com/mayamitra/code1/blob/master/Week5/week5_homework_midtermPractice/week5_homework_midtermPractice.pde
+https://github.com/mayamitra/code1/blob/master/Week5/week5_homeworkLoop/week5_homeworkLoop.pde
+https://github.com/mayamitra/code1/blob/master/Week5/week5_10PrintPattern/week5_10PrintPattern.pde
+
 ## Week 4
 Shantanu Nair https://gist.github.com/KamikaziTaz1/a6ab478d04ec95f5fe7e80410efd6657
 
