@@ -18,7 +18,7 @@ https://github.com/bejcindy/Code-1/blob/master/Homework/MidTermPractice/MidTermP
 
 Esther Nam
 https://gist.github.com/esthernam1/6da5bdca44b3e5f62b5d78a2bdde0d12
-https://gist.github.com/esthernam1/b5f4b7a416548f5743844b6fae6c5eb6
+https://gist.github.com/esthernam1/907c186e1d6c682ae811c4ad346f1125
 
 Michael Costello
 https://gist.github.com/spicymichael/830b3725297c4d25487acf1d6787200e
