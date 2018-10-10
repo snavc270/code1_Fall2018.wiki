@@ -53,6 +53,10 @@ https://gist.github.com/Adititimbadia/82cc26ed3e0dea64cd97fb3deed4fac8
 Trevor Cheitlin
 https://gist.github.com/trevcheit/bd2a1ca379e2234349355572ad98aeea
 
+Audrey Xu
+https://gist.github.com/audreyxu8/0e0987d8e98951354c4a12bd4dfb6c66
+https://gist.github.com/audreyxu8/7ca137b56db5ae0e3b8babb05b13ec73
+
 ## Week 4
 Shantanu Nair https://gist.github.com/KamikaziTaz1/a6ab478d04ec95f5fe7e80410efd6657
 
