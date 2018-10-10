@@ -9,8 +9,6 @@ https://gist.github.com/Marchahr/fb335d841d97ef14873f4901f87f03d3
 https://gist.github.com/Marchahr/fb335d841d97ef14873f4901f87f03d3
 https://gist.github.com/Marchahr/e4d07ca3cdf65310bd1c6c1f32ac1848
 
-Aditi Timbadia https://gist.github.com/Adititimbadia/3d0529ccbdb60952be0d113bd02abe01
-
 Shantanu Nair https://gist.github.com/KamikaziTaz1/50c4e041d9f745d2be732d308fc1fb8d
 
 Cindy Fan
@@ -47,6 +45,10 @@ https://gist.github.com/haneulbak/5cd394a069842c9b3afa0fee9cb6cca0
 
 Kayley Woods
 https://gist.github.com/GitKayley/7441f2e603b5efe70357188e89bdd513
+
+Aditi Timbadia 
+https://gist.github.com/Adititimbadia/3d0529ccbdb60952be0d113bd02abe01
+https://gist.github.com/Adititimbadia/82cc26ed3e0dea64cd97fb3deed4fac8
 
 ## Week 4
 Shantanu Nair https://gist.github.com/KamikaziTaz1/a6ab478d04ec95f5fe7e80410efd6657
