@@ -2,6 +2,14 @@
 
 This is where you'll be posting your homework assignments. Homework must be submitted before class time for full credit. To submit post a link to your assignment along with your name. 
 
+## Week 6
+
+Maya Mitrasinovic
+https://github.com/mayamitra/code1/blob/master/week6/week6_homework_probability/week6_homework_probability.pde
+https://github.com/mayamitra/code1/blob/master/week6/week6_homework/week6_homework.pde
+https://github.com/mayamitra/code1/blob/master/week6/week6_homework_midtermPractice/week6_homework_midtermPractice.pde
+https://github.com/mayamitra/code1/blob/master/week6/week6_homework_midtermPractice2/week6_homework_midtermPractice2.pde
+
 ## Week 5
 
 Mariana Chahrouri 
