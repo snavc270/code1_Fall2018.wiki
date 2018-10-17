@@ -20,6 +20,13 @@ https://gist.github.com/esthernam1/68e8b55a95a59138a29bc4ecf5a76c53
 https://gist.github.com/esthernam1/67c6f880f02a2fd8fbf4ddafdc91cf85
 https://gist.github.com/esthernam1/b24d28282e429482d2edea2f7fdc28cd
 https://gist.github.com/esthernam1/632aac1cff48e9b8bbe41d493da21073
+
+Trevor Cheitlin
+https://gist.github.com/trevcheit/1946ad8132212182dfc5e01fc1807b19
+https://gist.github.com/trevcheit/0361c8e5168faacf57228dff1287076c
+https://gist.github.com/trevcheit/d5deb47284f6238140a3823bc9779f15
+https://gist.github.com/trevcheit/f295bede583c9d905077da71c75c714e
+
 ## Week 5
 
 Mariana Chahrouri 
