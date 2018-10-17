@@ -10,6 +10,11 @@ https://github.com/mayamitra/code1/blob/master/week6/week6_homework/week6_homewo
 https://github.com/mayamitra/code1/blob/master/week6/week6_homework_midtermPractice/week6_homework_midtermPractice.pde
 https://github.com/mayamitra/code1/blob/master/week6/week6_homework_midtermPractice2/week6_homework_midtermPractice2.pde
 
+Michael Costello
+https://github.com/spicymichael/code1/blob/master/week6/week6_midterm1/week6_midterm1.pde
+https://github.com/spicymichael/code1/blob/master/week6/week6_midterm2/week6_midterm2.pde
+https://github.com/spicymichael/code1/blob/master/week6/week6_homework/week6_homework.pde
+
 ## Week 5
 
 Mariana Chahrouri 
