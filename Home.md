@@ -41,6 +41,8 @@ https://gist.github.com/audreyxu8/742aa9f47598aee8593850c826af859c
 https://gist.github.com/audreyxu8/493299ea2a305b37ca9b51434123701e
 https://gist.github.com/audreyxu8/57efcfdf104a5dce3032290e8e2d0792
 
+Alicia Pan
+https://github.com/alic3579/code1_test/tree/master/HW/Week_6_HW
 
 
 ## Week 5
