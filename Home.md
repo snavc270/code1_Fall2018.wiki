@@ -15,6 +15,11 @@ https://github.com/spicymichael/code1/blob/master/week6/week6_midterm1/week6_mid
 https://github.com/spicymichael/code1/blob/master/week6/week6_midterm2/week6_midterm2.pde
 https://github.com/spicymichael/code1/blob/master/week6/week6_homework/week6_homework.pde
 
+Esther Nam
+https://gist.github.com/esthernam1/68e8b55a95a59138a29bc4ecf5a76c53
+https://gist.github.com/esthernam1/67c6f880f02a2fd8fbf4ddafdc91cf85
+https://gist.github.com/esthernam1/b24d28282e429482d2edea2f7fdc28cd
+https://gist.github.com/esthernam1/632aac1cff48e9b8bbe41d493da21073
 ## Week 5
 
 Mariana Chahrouri 
