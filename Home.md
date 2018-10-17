@@ -49,6 +49,11 @@ https://github.com/bejcindy/Code-1/blob/master/Homework/Possibility_and_String/P
 https://github.com/bejcindy/Code-1/blob/master/Homework/Week6_MidTermPractice1/Week6_MidTermPractice1.pde
 https://github.com/bejcindy/Code-1/blob/master/Homework/Week6_MidTermPractice2/Week6_MidTermPractice2.pde
 
+Aditi Timbadia
+https://github.com/Adititimbadia/Code_1/blob/master/Week_6/week_6/week_6_.pde
+https://github.com/Adititimbadia/Code_1/blob/master/Week_6/midterm_practice_1/midterm_practice_1.pde
+https://github.com/Adititimbadia/Code_1/blob/master/Week_6/midterm_pratice_2/midterm_pratice_2.pde
+
 ## Week 5
 
 Mariana Chahrouri 
