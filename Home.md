@@ -27,6 +27,11 @@ https://gist.github.com/trevcheit/0361c8e5168faacf57228dff1287076c
 https://gist.github.com/trevcheit/d5deb47284f6238140a3823bc9779f15
 https://gist.github.com/trevcheit/f295bede583c9d905077da71c75c714e
 
+Jiyuan Zhan
+https://gist.github.com/Jzhan170/60dafedef91c997cadf8d2345b9206f0
+https://gist.github.com/Jzhan170/c1fb8f0cad519e4e2ab0373d4e4a21c4
+https://gist.github.com/Jzhan170/86f96d8722febc46e9041fa70e960679
+
 ## Week 5
 
 Mariana Chahrouri 
