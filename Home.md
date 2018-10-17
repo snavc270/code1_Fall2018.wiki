@@ -44,6 +44,10 @@ https://gist.github.com/audreyxu8/57efcfdf104a5dce3032290e8e2d0792
 Alicia Pan
 https://github.com/alic3579/code1_test/tree/master/HW/Week_6_HW
 
+Cindy Fan
+https://github.com/bejcindy/Code-1/blob/master/Homework/Possibility_and_String/Possibility_and_String.pde
+https://github.com/bejcindy/Code-1/blob/master/Homework/Week6_MidTermPractice1/Week6_MidTermPractice1.pde
+https://github.com/bejcindy/Code-1/blob/master/Homework/Week6_MidTermPractice2/Week6_MidTermPractice2.pde
 
 ## Week 5
 
