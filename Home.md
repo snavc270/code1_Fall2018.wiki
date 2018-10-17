@@ -3,6 +3,10 @@
 This is where you'll be posting your homework assignments. Homework must be submitted before class time for full credit. To submit post a link to your assignment along with your name. 
 
 ## Week 6
+Shantanu Nair
+https://gist.github.com/KamikaziTaz1/b15b2b055e6a05e64ff8b4979c757d0b
+https://gist.github.com/KamikaziTaz1/87c4e52adc6c78b5b4216c8947aaf461
+https://gist.github.com/KamikaziTaz1/4f9b2f5386cdae676dab6a4d4aeaaf7f
 
 Maya Mitrasinovic
 https://github.com/mayamitra/code1/blob/master/week6/week6_homework_probability/week6_homework_probability.pde
