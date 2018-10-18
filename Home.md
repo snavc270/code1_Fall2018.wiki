@@ -7,6 +7,13 @@ Cindy Fan
 https://github.com/bejcindy/Code-1/tree/master/Homework/Week7%20MidTermPractice
 https://github.com/bejcindy/Code-1/blob/master/Homework/Clock/Clock.pde
 
+Maya Mitrasinovic
+https://github.com/mayamitra/code1/blob/master/Week7/week7_homework_midtermpractice1/week7_homework_midtermpractice1.pde
+https://github.com/mayamitra/code1/blob/master/Week7/week7_homework_midtermpractice2/week7_homework_midtermpractice2.pde
+https://github.com/mayamitra/code1/blob/master/Week7/week7_homework_midtermpractice3/week7_homework_midtermpractice3.pde
+https://github.com/mayamitra/code1/blob/master/Week7/week7_homework_midtermpractice4/week7_homework_midtermpractice4.pde
+https://github.com/mayamitra/code1/blob/master/Week7/week7_homework_midtermpractice5/week7_homework_midtermpractice5.pde
+
 ## Week 6
 Shantanu Nair
 https://gist.github.com/KamikaziTaz1/b15b2b055e6a05e64ff8b4979c757d0b
