@@ -2,6 +2,11 @@
 
 This is where you'll be posting your homework assignments. Homework must be submitted before class time for full credit. To submit post a link to your assignment along with your name. 
 
+## Week 7
+Cindy Fan
+https://github.com/bejcindy/Code-1/tree/master/Homework/Week7%20MidTermPractice
+https://github.com/bejcindy/Code-1/blob/master/Homework/Clock/Clock.pde
+
 ## Week 6
 Shantanu Nair
 https://gist.github.com/KamikaziTaz1/b15b2b055e6a05e64ff8b4979c757d0b
