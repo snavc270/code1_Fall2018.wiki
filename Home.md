@@ -14,6 +14,13 @@ https://github.com/mayamitra/code1/blob/master/Week7/week7_homework_midtermpract
 https://github.com/mayamitra/code1/blob/master/Week7/week7_homework_midtermpractice4/week7_homework_midtermpractice4.pde
 https://github.com/mayamitra/code1/blob/master/Week7/week7_homework_midtermpractice5/week7_homework_midtermpractice5.pde
 
+Aditi Timbadia
+https://github.com/Adititimbadia/Code_1/blob/2c38f91d5c315a28829fbb350a09302b20d556a7/Week_7/midterm_prac_1/midterm_prac_1.pde
+https://github.com/Adititimbadia/Code_1/blob/2c38f91d5c315a28829fbb350a09302b20d556a7/Week_7/midterm_prac_2/midterm_prac_2.pde
+https://github.com/Adititimbadia/Code_1/blob/2c38f91d5c315a28829fbb350a09302b20d556a7/Week_7/midterm_prac_array/midterm_prac_array.pde
+https://github.com/Adititimbadia/Code_1/blob/2c38f91d5c315a28829fbb350a09302b20d556a7/Week_7/probability_midterm_prac/probability_midterm_prac.pde
+https://github.com/Adititimbadia/Code_1/blob/2c38f91d5c315a28829fbb350a09302b20d556a7/Week_7/array_map_midterm_prac/array_map_midterm_prac.pde
+
 ## Week 6
 Shantanu Nair
 https://gist.github.com/KamikaziTaz1/b15b2b055e6a05e64ff8b4979c757d0b
