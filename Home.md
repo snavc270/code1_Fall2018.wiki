@@ -31,6 +31,13 @@ https://gist.github.com/trevcheit/c61bf0a669d3971911f19a3cad36e6e6
 https://gist.github.com/trevcheit/d38e3f7a0151318f10960831fe07b698
 https://gist.github.com/trevcheit/a961b3a5156d2334180dae72a588d577
 
+Jiyuan Zhan
+https://gist.github.com/Jzhan170/e113aefdd2332a09d80bd240ffa0595b
+https://gist.github.com/Jzhan170/01f6d1089b88da5482f9ca6f6da786b5
+https://gist.github.com/Jzhan170/fdff0165b8eaee46f0b330711762c8ed
+https://gist.github.com/Jzhan170/94e070aea3878d4070e449164dc79efc
+https://gist.github.com/Jzhan170/1b5f4e7eff572d4afe22fa9e0444a54a
+
 ## Week 6
 Shantanu Nair
 https://gist.github.com/KamikaziTaz1/b15b2b055e6a05e64ff8b4979c757d0b
