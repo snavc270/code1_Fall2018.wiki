@@ -24,6 +24,13 @@ https://github.com/Adititimbadia/Code_1/blob/2c38f91d5c315a28829fbb350a09302b20d
 https://github.com/Adititimbadia/Code_1/blob/2c38f91d5c315a28829fbb350a09302b20d556a7/Week_7/probability_midterm_prac/probability_midterm_prac.pde
 https://github.com/Adititimbadia/Code_1/blob/2c38f91d5c315a28829fbb350a09302b20d556a7/Week_7/array_map_midterm_prac/array_map_midterm_prac.pde
 
+Trevor Cheitlin
+https://gist.github.com/trevcheit/dc002b607c12291aa12e72033aa80bae
+https://gist.github.com/trevcheit/7f4de986ea3933d96b2a8e0953de54bf
+https://gist.github.com/trevcheit/c61bf0a669d3971911f19a3cad36e6e6
+https://gist.github.com/trevcheit/d38e3f7a0151318f10960831fe07b698
+https://gist.github.com/trevcheit/a961b3a5156d2334180dae72a588d577
+
 ## Week 6
 Shantanu Nair
 https://gist.github.com/KamikaziTaz1/b15b2b055e6a05e64ff8b4979c757d0b
