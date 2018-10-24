@@ -3,6 +3,9 @@
 This is where you'll be posting your homework assignments. Homework must be submitted before class time for full credit. To submit post a link to your assignment along with your name. 
 
 ## Week 7
+
+Michael Costello - https://github.com/spicymichael/code1/tree/master/week7/week7_midterm
+
 Cindy Fan
 https://github.com/bejcindy/Code-1/tree/master/Homework/Week7%20MidTermPractice
 https://github.com/bejcindy/Code-1/blob/master/Homework/Clock/Clock.pde
