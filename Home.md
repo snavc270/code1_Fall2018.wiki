@@ -38,6 +38,12 @@ https://gist.github.com/Jzhan170/fdff0165b8eaee46f0b330711762c8ed
 https://gist.github.com/Jzhan170/94e070aea3878d4070e449164dc79efc
 https://gist.github.com/Jzhan170/1b5f4e7eff572d4afe22fa9e0444a54a
 
+Esther Nam
+https://github.com/esthernam1/Code-1/blob/master/Midterm_7_1/Midterm_7_1.pde
+https://github.com/esthernam1/Code-1/blob/master/Midterm_7_2/Midterm_7_2.pde
+https://github.com/esthernam1/Code-1/blob/master/Midterm_7_3/Midterm_7_3.pde
+https://github.com/esthernam1/Code-1/blob/master/Midterm_7_5/Midterm_7_4.pde
+https://github.com/esthernam1/Code-1/blob/master/Midterm_7_5_updated/Midterm_7_5_updated.pde
 ## Week 6
 Shantanu Nair
 https://gist.github.com/KamikaziTaz1/b15b2b055e6a05e64ff8b4979c757d0b
