@@ -6,6 +6,8 @@ This is where you'll be posting your homework assignments. Homework must be subm
 
 Maya Mitrasinovic: https://github.com/mayamitra/code1/tree/master/Week9/week9_homework
 
+Esther Nam: https://github.com/esthernam1/Code-1/tree/master/Week_9_Homework
+
 ## Week 7
 
 Michael Costello - https://github.com/spicymichael/code1/tree/master/week7/week7_midterm
