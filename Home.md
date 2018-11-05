@@ -8,6 +8,8 @@ Maya Mitrasinovic: https://github.com/mayamitra/code1/tree/master/Week9/week9_ho
 
 Esther Nam: https://github.com/esthernam1/Code-1/tree/master/Week_9_Homework
 
+Trevor Cheitlin: https://github.com/trevcheit/code1-hw/tree/master/cheitlin_hw09
+
 ## Week 7
 
 Michael Costello - https://github.com/spicymichael/code1/tree/master/week7/week7_midterm
