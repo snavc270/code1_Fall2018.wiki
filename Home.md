@@ -4,6 +4,8 @@ This is where you'll be posting your homework assignments. Homework must be subm
 
 ## Week 9
 
+Shantanu Nair: https://gist.github.com/KamikaziTaz1/4a6f7cc52acf5d7f375325496831e787
+
 Michael Costello - https://github.com/spicymichael/code1/tree/master/week09/week9_homework
 
 Maya Mitrasinovic: https://github.com/mayamitra/code1/tree/master/Week9/week9_homework
