@@ -18,6 +18,7 @@ Audrey Xu: https://gist.github.com/audreyxu8/9c477b75571ee8ed0105ba6eb277703b
 
 Alicia Pan: https://github.com/alic3579/code1_test/tree/master/HW/Week_9_HW
 
+Cindy Fan: https://github.com/bejcindy/Code-1/tree/master/Homework/Class
 
 ## Week 7
 
