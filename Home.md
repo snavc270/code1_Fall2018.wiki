@@ -4,6 +4,8 @@ This is where you'll be posting your homework assignments. Homework must be subm
 
 ## Week 9
 
+Mariana Chahrouri : https://github.com/Marchahr/code1/tree/master/code1/Week%209/Week9_HW_Classes
+
 Shantanu Nair: https://gist.github.com/KamikaziTaz1/4a6f7cc52acf5d7f375325496831e787
 
 Michael Costello - https://github.com/spicymichael/code1/tree/master/week09/week9_homework
@@ -69,6 +71,10 @@ Alicia Pan: https://github.com/alic3579/code1_test/tree/master/HW/Week_7_HW
 
 
 ## Week 6
+
+Mariana Chahrouri
+https://github.com/Marchahr/code1/tree/master/code1/Week%206/Wk6_HW_Arrays
+
 Shantanu Nair
 https://gist.github.com/KamikaziTaz1/b15b2b055e6a05e64ff8b4979c757d0b
 https://gist.github.com/KamikaziTaz1/87c4e52adc6c78b5b4216c8947aaf461
