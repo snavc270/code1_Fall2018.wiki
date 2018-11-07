@@ -12,6 +12,8 @@ Esther Nam: https://github.com/esthernam1/Code-1/tree/master/Week_9_Homework
 
 Trevor Cheitlin: https://github.com/trevcheit/code1-hw/tree/master/cheitlin_hw09
 
+Audrey Xu: https://gist.github.com/audreyxu8/9c477b75571ee8ed0105ba6eb277703b
+
 ## Week 7
 
 Michael Costello - https://github.com/spicymichael/code1/tree/master/week7/week7_midterm
