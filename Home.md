@@ -16,6 +16,9 @@ Trevor Cheitlin: https://github.com/trevcheit/code1-hw/tree/master/cheitlin_hw09
 
 Audrey Xu: https://gist.github.com/audreyxu8/9c477b75571ee8ed0105ba6eb277703b
 
+Alicia Pan: https://github.com/alic3579/code1_test/tree/master/HW/Week_9_HW
+
+
 ## Week 7
 
 Michael Costello - https://github.com/spicymichael/code1/tree/master/week7/week7_midterm
@@ -58,6 +61,10 @@ https://github.com/esthernam1/Code-1/blob/master/Midterm_7_2/Midterm_7_2.pde
 https://github.com/esthernam1/Code-1/blob/master/Midterm_7_3/Midterm_7_3.pde
 https://github.com/esthernam1/Code-1/blob/master/Midterm_7_5/Midterm_7_4.pde
 https://github.com/esthernam1/Code-1/blob/master/Midterm_7_5_updated/Midterm_7_5_updated.pde
+
+Alicia Pan: https://github.com/alic3579/code1_test/tree/master/HW/Week_7_HW
+
+
 ## Week 6
 Shantanu Nair
 https://gist.github.com/KamikaziTaz1/b15b2b055e6a05e64ff8b4979c757d0b
