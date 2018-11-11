@@ -2,6 +2,10 @@
 
 This is where you'll be posting your homework assignments. Homework must be submitted before class time for full credit. To submit post a link to your assignment along with your name. 
 
+## Week 10
+
+Aditi Timbadia: https://github.com/Adititimbadia/Code_1/tree/master/Week_10/Solar_System
+
 ## Week 9
 
 Mariana Chahrouri : https://github.com/Marchahr/code1/tree/master/code1/Week%209/Week9_HW_Classes
