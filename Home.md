@@ -4,7 +4,9 @@ This is where you'll be posting your homework assignments. Homework must be subm
 
 ## Week 10
 
-Aditi Timbadia: https://github.com/Adititimbadia/Code_1/tree/master/Week_10/Solar_System
+Aditi Timbadia : https://github.com/Adititimbadia/Code_1/tree/master/Week_10/Solar_System
+
+Esther Nam : https://github.com/esthernam1/Code-1/tree/master/Week%2010/Week10_homework
 
 ## Week 9
 
