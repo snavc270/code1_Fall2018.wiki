@@ -12,6 +12,8 @@ Trevor Cheitlin : https://github.com/trevcheit/code1-hw/tree/master/cheitlin_hw1
 
 Maya Mitrasinovic: https://github.com/mayamitra/code1/tree/master/Week10/week10_homework
 
+Jiyuan Zhan:https://gist.github.com/Jzhan170/69dc9f9cd75aa3c9a2ad4ec3a7806777
+
 ## Week 9
 
 Mariana Chahrouri : https://github.com/Marchahr/code1/tree/master/code1/Week%209/Week9_HW_Classes
