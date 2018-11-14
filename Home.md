@@ -20,7 +20,7 @@ Audrey Xu: https://github.com/audreyxu8/Gourmet-Code/tree/master/Wk10HW
 
 Cindy Fan: https://github.com/bejcindy/Code-1/tree/master/Homework/Class
 
-Alicia Pan: https://github.com/alic3579/code1_test/tree/master/HW/Week_10_HW/ver_2Winter_Scene_Class
+Alicia Pan: https://github.com/alic3579/code1_test/tree/master/HW/Week_10_HW
 
 
 ## Week 9
