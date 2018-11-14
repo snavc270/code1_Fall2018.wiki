@@ -8,6 +8,8 @@ Aditi Timbadia : https://github.com/Adititimbadia/Code_1/tree/master/Week_10/Sol
 
 Esther Nam : https://github.com/esthernam1/Code-1/tree/master/Week%2010/Week10_homework
 
+Trevor Cheitlin : https://github.com/trevcheit/code1-hw/tree/master/cheitlin_hw10
+
 ## Week 9
 
 Mariana Chahrouri : https://github.com/Marchahr/code1/tree/master/code1/Week%209/Week9_HW_Classes
