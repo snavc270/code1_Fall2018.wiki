@@ -47,6 +47,8 @@ Cindy Fan: https://github.com/bejcindy/Code-1/tree/master/Homework/Class
 
 Aditi Timbadia: https://github.com/Adititimbadia/Code_1/tree/master/Week_9/Solar_System
 
+haneul bak: https://gist.github.com/haneulbak/83e6c014d5d58c3744e13b562c3786bd
+
 ## Week 7
 
 Michael Costello - https://github.com/spicymichael/code1/tree/master/week7/week7_midterm
