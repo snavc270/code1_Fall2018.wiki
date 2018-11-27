@@ -24,6 +24,7 @@ Cindy Fan: https://github.com/bejcindy/Code-1/tree/master/Homework/Class
 
 Alicia Pan: https://github.com/alic3579/code1_test/tree/master/HW/Week_10_HW
 
+haneul bak (Hanul Park): https://gist.github.com/haneulbak/0efd2a31fb2e0f4b0c27908b267ed09d
 
 ## Week 9
 
